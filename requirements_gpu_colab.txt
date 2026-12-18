@@ -1,0 +1,6 @@
+# Optional GPU inference dependencies (used only when regenerating LLM outputs via generation/generate_colab.py; not required for deterministic CPU governance/evaluation reproduction)
+torch==2.10.0
+transformers==5.2.0
+accelerate
+tqdm
+bitsandbytes>=0.43.0

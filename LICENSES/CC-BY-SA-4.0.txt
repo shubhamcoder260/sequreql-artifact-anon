@@ -1,0 +1,28 @@
+Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) Notice
+
+Full legal text: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+This artifact uses data derived from Spider 1.0 and Spider-CU:
+1. Spider 1.0 (`external/spider_data/`, fetched on demand by `scripts/setup_spider_data.py`;
+   raw Spider SQLite databases and `tables.json` are NOT redistributed inside this artifact):
+   Tao Yu, Rui Zhang, Kai Yang, Michihiro Yasunaga, Dongxu Wang, Zifan Li, James Ma,
+   Irene Li, Qingning Yao, Shanelle Roman, Zilin Zhang, and Dragomir Radev (2018).
+   "Spider: A Large-Scale Human-Labeled Dataset for Complex and Cross-Domain Semantic
+   Parsing and Text-to-SQL Task." Proc. EMNLP 2018.
+   Constituent dataset attributions per Spider 1.0 README.txt:
+   - Finegan-Dollak et al. (2018), ACL 2018 (P18-1033)
+   - Yaghmazadeh et al. (2017), OOPSLA 2017 (IMDB and Yelp)
+   - Li and Jagadish (2014), PVLDB 8(1) (Academic)
+   - Iyer et al. (2017), ACL 2017 (Scholar, ATIS, Geography)
+   - Zelle and Mooney (1996), AAAI 1996 (Geography, original)
+   - Tang and Mooney (2000), EMNLP/VLC 2000 (Restaurants)
+   - Popescu et al. (2003), IUI 2003 (Restaurants)
+   - Giordani and Moschitti (2012), TES 2012 (Restaurants)
+
+2. Spider-CU (`upstream_pcc_sql/data/dev.json`, derived from Spider 1.0 and released
+   under CC BY-SA 4.0 by the PCC-SQL authors):
+   Ryoto Miyamoto, Xin Fan, and Hayato Yamana (2026). "PCC-SQL: Policy-Conditioned
+   Constrained Decoding for Column-Level Access Control in Text-to-SQL."
+   AACL-IJCNLP 2026 / arXiv:2607.12341.
+   ShareAlike notice: Any derivative distributions of `data/dev.json` or Spider 1.0
+   schemas/databases must preserve this CC BY-SA 4.0 notice and appropriate attribution.

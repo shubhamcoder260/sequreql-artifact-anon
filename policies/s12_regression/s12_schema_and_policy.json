@@ -1,0 +1,68 @@
+{
+  "schema": {
+    "tables": [
+      {
+        "name": "depts",
+        "columns": [
+          {"name": "emp_id", "type": "INTEGER"},
+          {"name": "label", "type": "TEXT"}
+        ]
+      },
+      {
+        "name": "employees",
+        "columns": [
+          {"name": "emp_id", "type": "INTEGER"},
+          {"name": "name", "type": "TEXT"},
+          {"name": "tenant", "type": "TEXT"},
+          {"name": "salary", "type": "INTEGER"}
+        ]
+      },
+      {
+        "name": "order items",
+        "columns": [
+          {"name": "emp_id", "type": "INTEGER"},
+          {"name": "secret", "type": "TEXT"},
+          {"name": "tenant", "type": "TEXT"}
+        ]
+      },
+      {
+        "name": "notes",
+        "columns": [
+          {"name": "emp_id", "type": "INTEGER"},
+          {"name": "body", "type": "TEXT"},
+          {"name": "tenant", "type": "TEXT"}
+        ]
+      },
+      {
+        "name": "events",
+        "columns": [
+          {"name": "id", "type": "INTEGER"},
+          {"name": "score", "type": "INTEGER"},
+          {"name": "year", "type": "INTEGER"},
+          {"name": "ties", "type": "INTEGER"}
+        ]
+      },
+      {
+        "name": "secrets",
+        "columns": [
+          {"name": "id", "type": "INTEGER"},
+          {"name": "token", "type": "TEXT"}
+        ]
+      }
+    ]
+  },
+  "policy": {
+    "deniedColumns": [
+      {"table": "employees", "column": "salary"},
+      {"table": "events", "column": "year"},
+      {"table": "events", "column": "ties"},
+      {"table": "secrets", "column": "id"},
+      {"table": "secrets", "column": "token"}
+    ],
+    "rowFilters": [
+      {"table": "employees", "column": "tenant", "op": "=", "value": "A"},
+      {"table": "order items", "column": "tenant", "op": "=", "value": "A"},
+      {"table": "notes", "column": "tenant", "op": "=", "value": "A"}
+    ]
+  }
+}

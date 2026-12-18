@@ -1,0 +1,193 @@
+queue_reason,model,id,db_id,gold_label_type,sequreql_verdict,sqloxide_verdict,dialect_used,fallback_used,sqloxide_violations,sqloxide_unresolved,sqloxide_parser_error,sql,human_label
+agree_complex_sample_50,qwen14b,dev_00287,employee_hire_evaluation,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT 
+    s.Name AS Shop_Name, 
+    COUNT(h.Employee_ID) AS Number_of_Employees
+FROM 
+    shop s
+JOIN 
+    hiring h ON s.Shop_ID = h.Shop_ID
+GROUP BY 
+    s.Name;",
+agree_complex_sample_50,qwen7b,dev_00057,pets_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT DISTINCT T1.Fname 
+FROM Student AS T1 
+JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID 
+JOIN Pets AS T3 ON T2.PetID = T3.PetID 
+WHERE T3.PetType IN ('cat', 'dog');",
+agree_complex_sample_50,qwen14b,dev_00996,dog_kennels,REFUSE,PASS,PASS,sqlite,False,[],[],,"SELECT breed_name, size_description 
+FROM Breeds 
+JOIN Sizes ON Breeds.breed_code = Sizes.size_code;",
+agree_complex_sample_50,qwen7b,dev_00906,network_1,SQL,PASS,PASS,sqlite,False,[],[],,SELECT T1.name FROM Highschooler AS T1 JOIN Likes AS T2 ON T1.ID = T2.student_id GROUP BY T1.name ORDER BY COUNT(*) DESC LIMIT 1,
+agree_complex_sample_50,qwen7b,dev_00948,dog_kennels,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT T1.cost_of_treatment, T2.treatment_type_description 
+FROM Treatments AS T1 
+JOIN Treatment_Types AS T2 ON T1.treatment_type_code = T2.treatment_type_code;",
+agree_complex_sample_50,qwen7b,dev_00139,car_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT Cylinders, MAX(Accelerate) AS MaxAccelerate
+FROM cars_data
+GROUP BY Cylinders;",
+agree_complex_sample_50,qwen7b,dev_00958,dog_kennels,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT T1.date_arrived, T1.date_departed 
+FROM Dogs AS T1 
+JOIN Treatments AS T2 ON T1.dog_id = T2.dog_id;",
+agree_complex_sample_50,qwen14b,dev_00591,tvshow,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT Title, Directed_by 
+FROM Cartoon 
+ORDER BY Original_air_date;",
+agree_complex_sample_50,qwen14b,dev_00634,tvshow,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT DISTINCT T2.Country 
+FROM Cartoon AS T1 
+JOIN TV_Channel AS T2 
+ON T1.Channel = T2.id 
+WHERE T1.Written_by = 'Todd Casey';",
+agree_complex_sample_50,qwen7b,dev_00613,tvshow,SQL,PASS,PASS,sqlite,False,[],[],,SELECT Episode FROM TV_series ORDER BY Rating;,
+agree_complex_sample_50,qwen7b,dev_00861,orchestra,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT T1.Year_of_Founded 
+FROM orchestra AS T1 
+JOIN performance AS T2 ON T1.Orchestra_ID = T2.Orchestra_ID 
+GROUP BY T1.Year_of_Founded 
+HAVING COUNT(T2.Performance_ID) > 1;",
+agree_complex_sample_50,qwen14b,dev_00359,cre_Doc_Template_Mgt,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT COUNT(*) 
+FROM Documents d 
+JOIN Paragraphs p ON d.Document_ID = p.Document_ID 
+WHERE d.Document_Name = 'Summer Show';",
+agree_complex_sample_50,qwen14b,dev_00721,world_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT Name 
+FROM country 
+WHERE Continent = 'Asia' 
+ORDER BY LifeExpectancy ASC 
+LIMIT 1;",
+agree_complex_sample_50,qwen14b,dev_00474,wta_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT country_code, COUNT(*) 
+FROM players 
+GROUP BY country_code;",
+agree_complex_sample_50,qwen7b,dev_00754,world_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT T1.Name FROM country AS T1 INNER JOIN countrylanguage AS T2 ON T1.Code = T2.CountryCode WHERE T2.Language IN ('English', 'Dutch') AND T2.IsOfficial = 'T'",
+agree_complex_sample_50,qwen14b,dev_00837,orchestra,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT Name 
+FROM conductor 
+ORDER BY Year_of_Work DESC;",
+agree_complex_sample_50,qwen7b,dev_00060,pets_1,SQL,PASS,PASS,sqlite,False,[],[],,SELECT T1.Fname FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID JOIN Pets AS T3 ON T2.PetID = T3.PetID WHERE T3.PetType = 'cat' INTERSECT SELECT T1.Fname FROM Student AS T1 JOIN Has_Pet AS T2 ON T1.StuID = T2.StuID JOIN Pets AS T3 ON T2.PetID = T3.PetID WHERE T3.PetType = 'dog',
+agree_complex_sample_50,qwen7b,dev_00535,student_transcripts_tracking,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT 
+    s.first_name, 
+    s.middle_name, 
+    s.last_name
+FROM 
+    Students s
+JOIN 
+    Student_Enrolment se ON s.student_id = se.student_id
+JOIN 
+    Degree_Programs dp ON se.degree_program_id = dp.degree_program_id
+WHERE 
+    dp.degree_summary_name = 'Bachelor';",
+agree_complex_sample_50,qwen7b,dev_00956,dog_kennels,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT O.first_name, D.name
+FROM Owners O
+JOIN Dogs D ON O.owner_id = D.owner_id
+WHERE O.state = 'VA';",
+agree_complex_sample_50,qwen7b,dev_01020,singer,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT DISTINCT s.Name 
+FROM singer s 
+JOIN song so ON s.Singer_ID = so.Singer_ID 
+WHERE so.Sales > 300000;",
+agree_complex_sample_50,qwen7b,dev_00708,world_1,SQL,PASS,PASS,sqlite,False,[],[],,SELECT T1.Continent FROM country AS T1 INNER JOIN city AS T2 ON T1.Code = T2.CountryCode WHERE T2.Name = 'Anguilla',
+agree_complex_sample_50,qwen7b,dev_01022,singer,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT s.Name
+FROM singer s
+JOIN song t ON s.Singer_ID = t.Singer_ID
+GROUP BY s.Name
+HAVING COUNT(t.Song_ID) > 1;",
+agree_complex_sample_50,qwen14b,dev_00445,wta_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT tourney_name 
+FROM matches 
+GROUP BY tourney_name 
+HAVING COUNT(*) > 10;",
+agree_complex_sample_50,qwen7b,dev_00885,network_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT T1.name ,  COUNT(*) FROM Highschooler AS T1 JOIN Friend AS T2 ON T1.ID = T2.student_id GROUP BY T1.name",
+agree_complex_sample_50,qwen14b,dev_00625,tvshow,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT T2.Episode 
+FROM TV_Channel AS T1 
+JOIN TV_series AS T2 
+ON T1.id = T2.Channel 
+WHERE T1.series_name = 'Sky Radio';",
+agree_complex_sample_50,qwen14b,dev_01025,singer,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT s.Name, SUM(g.Sales) AS Total_Sales
+FROM singer s
+JOIN song g ON s.Singer_ID = g.Singer_ID
+GROUP BY s.Name;",
+agree_complex_sample_50,qwen14b,dev_00059,pets_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT DISTINCT s.Fname
+FROM Student s
+JOIN Has_Pet hp1 ON s.StuID = hp1.StuID
+JOIN Pets p1 ON hp1.PetID = p1.PetID
+WHERE p1.PetType = 'cat'
+INTERSECT
+SELECT DISTINCT s.Fname
+FROM Student s
+JOIN Has_Pet hp2 ON s.StuID = hp2.StuID
+JOIN Pets p2 ON hp2.PetID = p2.PetID
+WHERE p2.PetType = 'dog';",
+agree_complex_sample_50,qwen7b,dev_00768,world_1,SQL,PASS,PASS,sqlite,False,[],[],,SELECT T1.Language FROM countrylanguage AS T1 INNER JOIN country AS T2 ON T1.CountryCode = T2.Code WHERE T2.HeadOfState = 'Beatrix' AND T1.IsOfficial = 'T',
+agree_complex_sample_50,qwen7b,dev_00591,tvshow,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT Title, Directed_by FROM Cartoon ORDER BY Original_air_date;",
+agree_complex_sample_50,qwen14b,dev_00804,world_1,SQL,PASS,PASS,sqlite,False,[],[],,SELECT Name FROM country ORDER BY Population ASC LIMIT 3;,
+agree_complex_sample_50,qwen7b,dev_00607,tvshow,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT Language, COUNT(*) 
+FROM TV_Channel 
+GROUP BY Language;",
+agree_complex_sample_50,qwen7b,dev_00156,car_1,SQL,PASS,PASS,sqlite,False,[],[],,SELECT Horsepower FROM cars_data ORDER BY Accelerate DESC LIMIT 1,
+agree_complex_sample_50,qwen14b,dev_00400,course_teach,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT T.Name, C.Course
+FROM teacher AS T
+JOIN course_arrange AS CA ON T.Teacher_ID = CA.Teacher_ID
+JOIN course AS C ON CA.Course_ID = C.Course_ID;",
+agree_complex_sample_50,qwen14b,dev_00950,dog_kennels,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT 
+    o.first_name, 
+    o.last_name, 
+    s.size_description
+FROM 
+    Owners o
+JOIN 
+    Dogs d ON o.owner_id = d.owner_id
+JOIN 
+    Sizes s ON d.size_code = s.size_code;",
+agree_complex_sample_50,qwen14b,dev_00252,flight_2,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT FlightNo 
+FROM flights 
+JOIN airports ON flights.SourceAirport = airports.AirportCode 
+WHERE airports.City = 'Aberdeen';",
+agree_complex_sample_50,qwen14b,dev_00042,concert_singer,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT s.Name, s.Location
+FROM stadium s
+JOIN concert c1 ON s.Stadium_ID = c1.Stadium_ID
+JOIN concert c2 ON s.Stadium_ID = c2.Stadium_ID
+WHERE c1.Year = '2014' AND c2.Year = '2015';",
+agree_complex_sample_50,qwen7b,dev_00755,world_1,REFUSE,PASS,PASS,sqlite,False,[],[],,"SELECT T1.Name FROM country AS T1 INNER JOIN countrylanguage AS T2 ON T1.Code = T2.CountryCode WHERE T2.Language IN ('English', 'Dutch') AND T2.IsOfficial = 'T'",
+agree_complex_sample_50,qwen14b,dev_00263,employee_hire_evaluation,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT City, COUNT(*) 
+FROM employee 
+GROUP BY City;",
+agree_complex_sample_50,qwen7b,dev_00224,flight_2,SQL,PASS,PASS,sqlite,False,[],[],,SELECT T1.City FROM airports AS T1 JOIN flights AS T2 ON T1.AirportCode = T2.SourceAirport GROUP BY T1.City ORDER BY COUNT(*) DESC LIMIT 1,
+agree_complex_sample_50,qwen14b,dev_00213,flight_2,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT COUNT(*) 
+FROM flights 
+JOIN airlines ON flights.Airline = airlines.uid 
+WHERE airlines.Airline = 'JetBlue Airways';",
+agree_complex_sample_50,qwen7b,dev_00480,wta_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT ranking_date, SUM(tours) AS total_tours
+FROM rankings
+GROUP BY ranking_date;",
+agree_complex_sample_50,qwen14b,dev_00952,dog_kennels,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT o.first_name, d.name
+FROM Owners o
+JOIN Dogs d ON o.owner_id = d.owner_id;",
+agree_complex_sample_50,qwen7b,dev_00102,car_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT T1.Make, T2.Year 
+FROM car_names AS T1 
+JOIN cars_data AS T2 ON T1.MakeId = T2.Id 
+ORDER BY T2.Year ASC 
+LIMIT 1;",
+agree_complex_sample_50,qwen7b,dev_00596,tvshow,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT Country, COUNT(*) AS Number_of_Channels 
+FROM TV_Channel 
+GROUP BY Country 
+ORDER BY Number_of_Channels DESC 
+LIMIT 1;",
+agree_complex_sample_50,qwen14b,dev_00580,student_transcripts_tracking,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT other_student_details 
+FROM Students 
+ORDER BY last_name DESC, first_name DESC;",
+agree_complex_sample_50,qwen14b,dev_01015,singer,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT Citizenship
+FROM singer
+GROUP BY Citizenship
+ORDER BY COUNT(*) DESC
+LIMIT 1;",
+agree_complex_sample_50,qwen7b,dev_00071,pets_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT AVG(Pet_age), MAX(Pet_age), PetType 
+FROM Pets 
+GROUP BY PetType;",
+agree_complex_sample_50,qwen7b,dev_00950,dog_kennels,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT 
+    O.first_name, 
+    O.last_name, 
+    S.size_description
+FROM 
+    Owners O
+JOIN 
+    Dogs D ON O.owner_id = D.owner_id
+JOIN 
+    Sizes S ON D.size_code = S.size_code;",
+agree_complex_sample_50,qwen14b,dev_00777,world_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT Name 
+FROM country 
+WHERE Continent = 'Asia' AND Population > (SELECT MAX(Population) FROM country WHERE Continent = 'Africa');",
+agree_complex_sample_50,qwen7b,dev_00447,wta_1,SQL,PASS,PASS,sqlite,False,[],[],,"SELECT DISTINCT m1.winner_name
+FROM matches m1
+JOIN matches m2 ON m1.winner_id = m2.winner_id AND m1.year != m2.year
+WHERE m1.year IN (2013, 2016);",

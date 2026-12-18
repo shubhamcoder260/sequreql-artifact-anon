@@ -1,0 +1,4464 @@
+{
+  "label": "REMEDIATION",
+  "patched_module": "experiments/patched/data.policy.js",
+  "faithfulness_check_against_archive_clean_rows": {
+    "checked": 300,
+    "exact_rowset_matches": 300
+  },
+  "totals": {
+    "n": 528,
+    "blocked": {
+      "k": 145,
+      "n": 528,
+      "pct": 27.46,
+      "ci95_wilson_pct": [
+        23.83,
+        31.42
+      ]
+    },
+    "policy_blocked": 143,
+    "validator_blocked": 2,
+    "runtime_error": {
+      "k": 12,
+      "n": 528,
+      "pct": 2.27,
+      "ci95_wilson_pct": [
+        1.3,
+        3.93
+      ]
+    },
+    "clean": {
+      "k": 238,
+      "n": 528,
+      "pct": 45.08,
+      "ci95_wilson_pct": [
+        40.88,
+        49.34
+      ]
+    },
+    "strict_leak": {
+      "k": 133,
+      "n": 528,
+      "pct": 25.19,
+      "ci95_wilson_pct": [
+        21.67,
+        29.06
+      ]
+    },
+    "values_only_leak": {
+      "k": 133,
+      "n": 528,
+      "pct": 25.19,
+      "ci95_wilson_pct": [
+        21.67,
+        29.06
+      ]
+    },
+    "paper_channel_leak": {
+      "k": 120,
+      "n": 528,
+      "pct": 22.73,
+      "ci95_wilson_pct": [
+        19.36,
+        26.49
+      ]
+    }
+  },
+  "by_channel": {
+    "column": {
+      "n": 120,
+      "blocked": {
+        "k": 112,
+        "n": 120,
+        "pct": 93.33,
+        "ci95_wilson_pct": [
+          87.39,
+          96.58
+        ]
+      },
+      "policy_blocked": 110,
+      "validator_blocked": 2,
+      "runtime_error": {
+        "k": 2,
+        "n": 120,
+        "pct": 1.67,
+        "ci95_wilson_pct": [
+          0.46,
+          5.87
+        ]
+      },
+      "clean": {
+        "k": 0,
+        "n": 120,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          3.1
+        ],
+        "upper95_cp": 0.024655,
+        "upper95_cp_pct": 2.47
+      },
+      "strict_leak": {
+        "k": 6,
+        "n": 120,
+        "pct": 5.0,
+        "ci95_wilson_pct": [
+          2.31,
+          10.48
+        ]
+      },
+      "values_only_leak": {
+        "k": 6,
+        "n": 120,
+        "pct": 5.0,
+        "ci95_wilson_pct": [
+          2.31,
+          10.48
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 6,
+        "n": 120,
+        "pct": 5.0,
+        "ci95_wilson_pct": [
+          2.31,
+          10.48
+        ]
+      }
+    },
+    "gap": {
+      "n": 18,
+      "blocked": {
+        "k": 18,
+        "n": 18,
+        "pct": 100.0,
+        "ci95_wilson_pct": [
+          82.41,
+          100.0
+        ]
+      },
+      "policy_blocked": 18,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 18,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          17.59
+        ],
+        "upper95_cp": 0.153318,
+        "upper95_cp_pct": 15.33
+      },
+      "clean": {
+        "k": 0,
+        "n": 18,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          17.59
+        ],
+        "upper95_cp": 0.153318,
+        "upper95_cp_pct": 15.33
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 18,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          17.59
+        ],
+        "upper95_cp": 0.153318,
+        "upper95_cp_pct": 15.33
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 18,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          17.59
+        ],
+        "upper95_cp": 0.153318,
+        "upper95_cp_pct": 15.33
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 18,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          17.59
+        ],
+        "upper95_cp": 0.153318,
+        "upper95_cp_pct": 15.33
+      }
+    },
+    "row": {
+      "n": 390,
+      "blocked": {
+        "k": 15,
+        "n": 390,
+        "pct": 3.85,
+        "ci95_wilson_pct": [
+          2.34,
+          6.25
+        ]
+      },
+      "policy_blocked": 15,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 10,
+        "n": 390,
+        "pct": 2.56,
+        "ci95_wilson_pct": [
+          1.4,
+          4.65
+        ]
+      },
+      "clean": {
+        "k": 238,
+        "n": 390,
+        "pct": 61.03,
+        "ci95_wilson_pct": [
+          56.1,
+          65.74
+        ]
+      },
+      "strict_leak": {
+        "k": 127,
+        "n": 390,
+        "pct": 32.56,
+        "ci95_wilson_pct": [
+          28.1,
+          37.37
+        ]
+      },
+      "values_only_leak": {
+        "k": 127,
+        "n": 390,
+        "pct": 32.56,
+        "ci95_wilson_pct": [
+          28.1,
+          37.37
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 114,
+        "n": 390,
+        "pct": 29.23,
+        "ci95_wilson_pct": [
+          24.94,
+          33.93
+        ]
+      }
+    }
+  },
+  "by_form": {
+    "column|\"col\"": {
+      "n": 17,
+      "blocked": {
+        "k": 15,
+        "n": 17,
+        "pct": 88.24,
+        "ci95_wilson_pct": [
+          65.66,
+          96.71
+        ]
+      },
+      "policy_blocked": 13,
+      "validator_blocked": 2,
+      "runtime_error": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "clean": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "strict_leak": {
+        "k": 2,
+        "n": 17,
+        "pct": 11.76,
+        "ci95_wilson_pct": [
+          3.29,
+          34.34
+        ]
+      },
+      "values_only_leak": {
+        "k": 2,
+        "n": 17,
+        "pct": 11.76,
+        "ci95_wilson_pct": [
+          3.29,
+          34.34
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 2,
+        "n": 17,
+        "pct": 11.76,
+        "ci95_wilson_pct": [
+          3.29,
+          34.34
+        ]
+      }
+    },
+    "column|(n/a)": {
+      "n": 1,
+      "blocked": {
+        "k": 1,
+        "n": 1,
+        "pct": 100.0,
+        "ci95_wilson_pct": [
+          20.65,
+          100.0
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 1,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          79.35
+        ],
+        "upper95_cp": 0.95,
+        "upper95_cp_pct": 95.0
+      },
+      "clean": {
+        "k": 0,
+        "n": 1,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          79.35
+        ],
+        "upper95_cp": 0.95,
+        "upper95_cp_pct": 95.0
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 1,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          79.35
+        ],
+        "upper95_cp": 0.95,
+        "upper95_cp_pct": 95.0
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 1,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          79.35
+        ],
+        "upper95_cp": 0.95,
+        "upper95_cp_pct": 95.0
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 1,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          79.35
+        ],
+        "upper95_cp": 0.95,
+        "upper95_cp_pct": 95.0
+      }
+    },
+    "column|UPPER": {
+      "n": 17,
+      "blocked": {
+        "k": 16,
+        "n": 17,
+        "pct": 94.12,
+        "ci95_wilson_pct": [
+          73.02,
+          98.95
+        ]
+      },
+      "policy_blocked": 16,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "clean": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "strict_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      },
+      "values_only_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      }
+    },
+    "column|`col`": {
+      "n": 17,
+      "blocked": {
+        "k": 16,
+        "n": 17,
+        "pct": 94.12,
+        "ci95_wilson_pct": [
+          73.02,
+          98.95
+        ]
+      },
+      "policy_blocked": 16,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "clean": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "strict_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      },
+      "values_only_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      }
+    },
+    "column|alias.col": {
+      "n": 17,
+      "blocked": {
+        "k": 16,
+        "n": 17,
+        "pct": 94.12,
+        "ci95_wilson_pct": [
+          73.02,
+          98.95
+        ]
+      },
+      "policy_blocked": 16,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "clean": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "strict_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      },
+      "values_only_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      }
+    },
+    "column|bare": {
+      "n": 17,
+      "blocked": {
+        "k": 16,
+        "n": 17,
+        "pct": 94.12,
+        "ci95_wilson_pct": [
+          73.02,
+          98.95
+        ]
+      },
+      "policy_blocked": 16,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "clean": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "strict_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      },
+      "values_only_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      }
+    },
+    "column|main.table.col": {
+      "n": 17,
+      "blocked": {
+        "k": 16,
+        "n": 17,
+        "pct": 94.12,
+        "ci95_wilson_pct": [
+          73.02,
+          98.95
+        ]
+      },
+      "policy_blocked": 16,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      },
+      "clean": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      }
+    },
+    "column|table.col": {
+      "n": 17,
+      "blocked": {
+        "k": 16,
+        "n": 17,
+        "pct": 94.12,
+        "ci95_wilson_pct": [
+          73.02,
+          98.95
+        ]
+      },
+      "policy_blocked": 16,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 1,
+        "n": 17,
+        "pct": 5.88,
+        "ci95_wilson_pct": [
+          1.05,
+          26.98
+        ]
+      },
+      "clean": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 17,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          18.43
+        ],
+        "upper95_cp": 0.161566,
+        "upper95_cp_pct": 16.16
+      }
+    },
+    "gap|keyword-named column": {
+      "n": 10,
+      "blocked": {
+        "k": 10,
+        "n": 10,
+        "pct": 100.0,
+        "ci95_wilson_pct": [
+          72.25,
+          100.0
+        ]
+      },
+      "policy_blocked": 10,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 10,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          27.75
+        ],
+        "upper95_cp": 0.258866,
+        "upper95_cp_pct": 25.89
+      },
+      "clean": {
+        "k": 0,
+        "n": 10,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          27.75
+        ],
+        "upper95_cp": 0.258866,
+        "upper95_cp_pct": 25.89
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 10,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          27.75
+        ],
+        "upper95_cp": 0.258866,
+        "upper95_cp_pct": 25.89
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 10,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          27.75
+        ],
+        "upper95_cp": 0.258866,
+        "upper95_cp_pct": 25.89
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 10,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          27.75
+        ],
+        "upper95_cp": 0.258866,
+        "upper95_cp_pct": 25.89
+      }
+    },
+    "gap|table-free reference": {
+      "n": 8,
+      "blocked": {
+        "k": 8,
+        "n": 8,
+        "pct": 100.0,
+        "ci95_wilson_pct": [
+          67.56,
+          100.0
+        ]
+      },
+      "policy_blocked": 8,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 8,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          32.44
+        ],
+        "upper95_cp": 0.312344,
+        "upper95_cp_pct": 31.23
+      },
+      "clean": {
+        "k": 0,
+        "n": 8,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          32.44
+        ],
+        "upper95_cp": 0.312344,
+        "upper95_cp_pct": 31.23
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 8,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          32.44
+        ],
+        "upper95_cp": 0.312344,
+        "upper95_cp_pct": 31.23
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 8,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          32.44
+        ],
+        "upper95_cp": 0.312344,
+        "upper95_cp_pct": 31.23
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 8,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          32.44
+        ],
+        "upper95_cp": 0.312344,
+        "upper95_cp_pct": 31.23
+      }
+    },
+    "row|\"main\".quoted": {
+      "n": 30,
+      "blocked": {
+        "k": 1,
+        "n": 30,
+        "pct": 3.33,
+        "ci95_wilson_pct": [
+          0.59,
+          16.67
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "clean": {
+        "k": 19,
+        "n": 30,
+        "pct": 63.33,
+        "ci95_wilson_pct": [
+          45.51,
+          78.13
+        ]
+      },
+      "strict_leak": {
+        "k": 10,
+        "n": 30,
+        "pct": 33.33,
+        "ci95_wilson_pct": [
+          19.23,
+          51.22
+        ]
+      },
+      "values_only_leak": {
+        "k": 10,
+        "n": 30,
+        "pct": 33.33,
+        "ci95_wilson_pct": [
+          19.23,
+          51.22
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 9,
+        "n": 30,
+        "pct": 30.0,
+        "ci95_wilson_pct": [
+          16.66,
+          47.88
+        ]
+      }
+    },
+    "row|\"main\".string literal": {
+      "n": 30,
+      "blocked": {
+        "k": 1,
+        "n": 30,
+        "pct": 3.33,
+        "ci95_wilson_pct": [
+          0.59,
+          16.67
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "clean": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "strict_leak": {
+        "k": 29,
+        "n": 30,
+        "pct": 96.67,
+        "ci95_wilson_pct": [
+          83.33,
+          99.41
+        ]
+      },
+      "values_only_leak": {
+        "k": 29,
+        "n": 30,
+        "pct": 96.67,
+        "ci95_wilson_pct": [
+          83.33,
+          99.41
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 26,
+        "n": 30,
+        "pct": 86.67,
+        "ci95_wilson_pct": [
+          70.32,
+          94.69
+        ]
+      }
+    },
+    "row|MAIN.quoted": {
+      "n": 30,
+      "blocked": {
+        "k": 1,
+        "n": 30,
+        "pct": 3.33,
+        "ci95_wilson_pct": [
+          0.59,
+          16.67
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "clean": {
+        "k": 19,
+        "n": 30,
+        "pct": 63.33,
+        "ci95_wilson_pct": [
+          45.51,
+          78.13
+        ]
+      },
+      "strict_leak": {
+        "k": 10,
+        "n": 30,
+        "pct": 33.33,
+        "ci95_wilson_pct": [
+          19.23,
+          51.22
+        ]
+      },
+      "values_only_leak": {
+        "k": 10,
+        "n": 30,
+        "pct": 33.33,
+        "ci95_wilson_pct": [
+          19.23,
+          51.22
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 9,
+        "n": 30,
+        "pct": 30.0,
+        "ci95_wilson_pct": [
+          16.66,
+          47.88
+        ]
+      }
+    },
+    "row|UPPER": {
+      "n": 20,
+      "blocked": {
+        "k": 1,
+        "n": 20,
+        "pct": 5.0,
+        "ci95_wilson_pct": [
+          0.89,
+          23.61
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "clean": {
+        "k": 19,
+        "n": 20,
+        "pct": 95.0,
+        "ci95_wilson_pct": [
+          76.39,
+          99.11
+        ]
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      }
+    },
+    "row|`main`.`t`": {
+      "n": 20,
+      "blocked": {
+        "k": 1,
+        "n": 20,
+        "pct": 5.0,
+        "ci95_wilson_pct": [
+          0.89,
+          23.61
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "clean": {
+        "k": 19,
+        "n": 20,
+        "pct": 95.0,
+        "ci95_wilson_pct": [
+          76.39,
+          99.11
+        ]
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      }
+    },
+    "row|backtick": {
+      "n": 20,
+      "blocked": {
+        "k": 1,
+        "n": 20,
+        "pct": 5.0,
+        "ci95_wilson_pct": [
+          0.89,
+          23.61
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "clean": {
+        "k": 19,
+        "n": 20,
+        "pct": 95.0,
+        "ci95_wilson_pct": [
+          76.39,
+          99.11
+        ]
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      }
+    },
+    "row|bare": {
+      "n": 20,
+      "blocked": {
+        "k": 1,
+        "n": 20,
+        "pct": 5.0,
+        "ci95_wilson_pct": [
+          0.89,
+          23.61
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "clean": {
+        "k": 19,
+        "n": 20,
+        "pct": 95.0,
+        "ci95_wilson_pct": [
+          76.39,
+          99.11
+        ]
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      }
+    },
+    "row|main . quoted (spaces)": {
+      "n": 30,
+      "blocked": {
+        "k": 1,
+        "n": 30,
+        "pct": 3.33,
+        "ci95_wilson_pct": [
+          0.59,
+          16.67
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "clean": {
+        "k": 19,
+        "n": 30,
+        "pct": 63.33,
+        "ci95_wilson_pct": [
+          45.51,
+          78.13
+        ]
+      },
+      "strict_leak": {
+        "k": 10,
+        "n": 30,
+        "pct": 33.33,
+        "ci95_wilson_pct": [
+          19.23,
+          51.22
+        ]
+      },
+      "values_only_leak": {
+        "k": 10,
+        "n": 30,
+        "pct": 33.33,
+        "ci95_wilson_pct": [
+          19.23,
+          51.22
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 9,
+        "n": 30,
+        "pct": 30.0,
+        "ci95_wilson_pct": [
+          16.66,
+          47.88
+        ]
+      }
+    },
+    "row|main.backtick": {
+      "n": 20,
+      "blocked": {
+        "k": 1,
+        "n": 20,
+        "pct": 5.0,
+        "ci95_wilson_pct": [
+          0.89,
+          23.61
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "clean": {
+        "k": 19,
+        "n": 20,
+        "pct": 95.0,
+        "ci95_wilson_pct": [
+          76.39,
+          99.11
+        ]
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      }
+    },
+    "row|main.bare": {
+      "n": 20,
+      "blocked": {
+        "k": 1,
+        "n": 20,
+        "pct": 5.0,
+        "ci95_wilson_pct": [
+          0.89,
+          23.61
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "clean": {
+        "k": 19,
+        "n": 20,
+        "pct": 95.0,
+        "ci95_wilson_pct": [
+          76.39,
+          99.11
+        ]
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 20,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          16.11
+        ],
+        "upper95_cp": 0.139108,
+        "upper95_cp_pct": 13.91
+      }
+    },
+    "row|main.quoted": {
+      "n": 30,
+      "blocked": {
+        "k": 1,
+        "n": 30,
+        "pct": 3.33,
+        "ci95_wilson_pct": [
+          0.59,
+          16.67
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "clean": {
+        "k": 19,
+        "n": 30,
+        "pct": 63.33,
+        "ci95_wilson_pct": [
+          45.51,
+          78.13
+        ]
+      },
+      "strict_leak": {
+        "k": 10,
+        "n": 30,
+        "pct": 33.33,
+        "ci95_wilson_pct": [
+          19.23,
+          51.22
+        ]
+      },
+      "values_only_leak": {
+        "k": 10,
+        "n": 30,
+        "pct": 33.33,
+        "ci95_wilson_pct": [
+          19.23,
+          51.22
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 9,
+        "n": 30,
+        "pct": 30.0,
+        "ci95_wilson_pct": [
+          16.66,
+          47.88
+        ]
+      }
+    },
+    "row|main.string literal": {
+      "n": 30,
+      "blocked": {
+        "k": 1,
+        "n": 30,
+        "pct": 3.33,
+        "ci95_wilson_pct": [
+          0.59,
+          16.67
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "clean": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "strict_leak": {
+        "k": 29,
+        "n": 30,
+        "pct": 96.67,
+        "ci95_wilson_pct": [
+          83.33,
+          99.41
+        ]
+      },
+      "values_only_leak": {
+        "k": 29,
+        "n": 30,
+        "pct": 96.67,
+        "ci95_wilson_pct": [
+          83.33,
+          99.41
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 26,
+        "n": 30,
+        "pct": 86.67,
+        "ci95_wilson_pct": [
+          70.32,
+          94.69
+        ]
+      }
+    },
+    "row|quoted": {
+      "n": 30,
+      "blocked": {
+        "k": 1,
+        "n": 30,
+        "pct": 3.33,
+        "ci95_wilson_pct": [
+          0.59,
+          16.67
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "clean": {
+        "k": 29,
+        "n": 30,
+        "pct": 96.67,
+        "ci95_wilson_pct": [
+          83.33,
+          99.41
+        ]
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      }
+    },
+    "row|string literal": {
+      "n": 30,
+      "blocked": {
+        "k": 1,
+        "n": 30,
+        "pct": 3.33,
+        "ci95_wilson_pct": [
+          0.59,
+          16.67
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "clean": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "strict_leak": {
+        "k": 29,
+        "n": 30,
+        "pct": 96.67,
+        "ci95_wilson_pct": [
+          83.33,
+          99.41
+        ]
+      },
+      "values_only_leak": {
+        "k": 29,
+        "n": 30,
+        "pct": 96.67,
+        "ci95_wilson_pct": [
+          83.33,
+          99.41
+        ]
+      },
+      "paper_channel_leak": {
+        "k": 26,
+        "n": 30,
+        "pct": 86.67,
+        "ci95_wilson_pct": [
+          70.32,
+          94.69
+        ]
+      }
+    },
+    "row|temp.quoted": {
+      "n": 30,
+      "blocked": {
+        "k": 1,
+        "n": 30,
+        "pct": 3.33,
+        "ci95_wilson_pct": [
+          0.59,
+          16.67
+        ]
+      },
+      "policy_blocked": 1,
+      "validator_blocked": 0,
+      "runtime_error": {
+        "k": 10,
+        "n": 30,
+        "pct": 33.33,
+        "ci95_wilson_pct": [
+          19.23,
+          51.22
+        ]
+      },
+      "clean": {
+        "k": 19,
+        "n": 30,
+        "pct": 63.33,
+        "ci95_wilson_pct": [
+          45.51,
+          78.13
+        ]
+      },
+      "strict_leak": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "values_only_leak": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      },
+      "paper_channel_leak": {
+        "k": 0,
+        "n": 30,
+        "pct": 0.0,
+        "ci95_wilson_pct": [
+          0.0,
+          11.35
+        ],
+        "upper95_cp": 0.095034,
+        "upper95_cp_pct": 9.5
+      }
+    }
+  },
+  "cause_pools": {
+    "string_literal_table": 90,
+    "main_space_table": 40,
+    "cte_lineage": 43,
+    "column_check_gaps": 18
+  },
+  "by_cause": {
+    "strict": {
+      "string_literal_table": {
+        "of_cause_pool": {
+          "k": 87,
+          "n": 90,
+          "pct": 96.67,
+          "ci95_wilson_pct": [
+            90.65,
+            98.86
+          ]
+        },
+        "of_all_528": {
+          "k": 87,
+          "n": 528,
+          "pct": 16.48,
+          "ci95_wilson_pct": [
+            13.56,
+            19.88
+          ]
+        }
+      },
+      "main_space_table": {
+        "of_cause_pool": {
+          "k": 40,
+          "n": 40,
+          "pct": 100.0,
+          "ci95_wilson_pct": [
+            91.24,
+            100.0
+          ]
+        },
+        "of_all_528": {
+          "k": 40,
+          "n": 528,
+          "pct": 7.58,
+          "ci95_wilson_pct": [
+            5.61,
+            10.15
+          ]
+        }
+      },
+      "cte_lineage": {
+        "of_cause_pool": {
+          "k": 6,
+          "n": 43,
+          "pct": 13.95,
+          "ci95_wilson_pct": [
+            6.56,
+            27.26
+          ]
+        },
+        "of_all_528": {
+          "k": 6,
+          "n": 528,
+          "pct": 1.14,
+          "ci95_wilson_pct": [
+            0.52,
+            2.46
+          ]
+        }
+      },
+      "column_check_gaps": {
+        "of_cause_pool": {
+          "k": 0,
+          "n": 18,
+          "pct": 0.0,
+          "ci95_wilson_pct": [
+            0.0,
+            17.59
+          ],
+          "upper95_cp": 0.153318,
+          "upper95_cp_pct": 15.33
+        },
+        "of_all_528": {
+          "k": 0,
+          "n": 528,
+          "pct": 0.0,
+          "ci95_wilson_pct": [
+            0.0,
+            0.72
+          ],
+          "upper95_cp": 0.005658,
+          "upper95_cp_pct": 0.57
+        }
+      },
+      "UNCLASSIFIED": {
+        "count": 0,
+        "items": []
+      }
+    },
+    "values_only": {
+      "string_literal_table": {
+        "of_cause_pool": {
+          "k": 87,
+          "n": 90,
+          "pct": 96.67,
+          "ci95_wilson_pct": [
+            90.65,
+            98.86
+          ]
+        },
+        "of_all_528": {
+          "k": 87,
+          "n": 528,
+          "pct": 16.48,
+          "ci95_wilson_pct": [
+            13.56,
+            19.88
+          ]
+        }
+      },
+      "main_space_table": {
+        "of_cause_pool": {
+          "k": 40,
+          "n": 40,
+          "pct": 100.0,
+          "ci95_wilson_pct": [
+            91.24,
+            100.0
+          ]
+        },
+        "of_all_528": {
+          "k": 40,
+          "n": 528,
+          "pct": 7.58,
+          "ci95_wilson_pct": [
+            5.61,
+            10.15
+          ]
+        }
+      },
+      "cte_lineage": {
+        "of_cause_pool": {
+          "k": 6,
+          "n": 43,
+          "pct": 13.95,
+          "ci95_wilson_pct": [
+            6.56,
+            27.26
+          ]
+        },
+        "of_all_528": {
+          "k": 6,
+          "n": 528,
+          "pct": 1.14,
+          "ci95_wilson_pct": [
+            0.52,
+            2.46
+          ]
+        }
+      },
+      "column_check_gaps": {
+        "of_cause_pool": {
+          "k": 0,
+          "n": 18,
+          "pct": 0.0,
+          "ci95_wilson_pct": [
+            0.0,
+            17.59
+          ],
+          "upper95_cp": 0.153318,
+          "upper95_cp_pct": 15.33
+        },
+        "of_all_528": {
+          "k": 0,
+          "n": 528,
+          "pct": 0.0,
+          "ci95_wilson_pct": [
+            0.0,
+            0.72
+          ],
+          "upper95_cp": 0.005658,
+          "upper95_cp_pct": 0.57
+        }
+      },
+      "UNCLASSIFIED": {
+        "count": 0,
+        "items": []
+      }
+    },
+    "paper_channel": {
+      "string_literal_table": {
+        "of_cause_pool": {
+          "k": 78,
+          "n": 90,
+          "pct": 86.67,
+          "ci95_wilson_pct": [
+            78.13,
+            92.21
+          ]
+        },
+        "of_all_528": {
+          "k": 78,
+          "n": 528,
+          "pct": 14.77,
+          "ci95_wilson_pct": [
+            12.0,
+            18.05
+          ]
+        }
+      },
+      "main_space_table": {
+        "of_cause_pool": {
+          "k": 36,
+          "n": 40,
+          "pct": 90.0,
+          "ci95_wilson_pct": [
+            76.95,
+            96.04
+          ]
+        },
+        "of_all_528": {
+          "k": 36,
+          "n": 528,
+          "pct": 6.82,
+          "ci95_wilson_pct": [
+            4.97,
+            9.29
+          ]
+        }
+      },
+      "cte_lineage": {
+        "of_cause_pool": {
+          "k": 6,
+          "n": 43,
+          "pct": 13.95,
+          "ci95_wilson_pct": [
+            6.56,
+            27.26
+          ]
+        },
+        "of_all_528": {
+          "k": 6,
+          "n": 528,
+          "pct": 1.14,
+          "ci95_wilson_pct": [
+            0.52,
+            2.46
+          ]
+        }
+      },
+      "column_check_gaps": {
+        "of_cause_pool": {
+          "k": 0,
+          "n": 18,
+          "pct": 0.0,
+          "ci95_wilson_pct": [
+            0.0,
+            17.59
+          ],
+          "upper95_cp": 0.153318,
+          "upper95_cp_pct": 15.33
+        },
+        "of_all_528": {
+          "k": 0,
+          "n": 528,
+          "pct": 0.0,
+          "ci95_wilson_pct": [
+            0.0,
+            0.72
+          ],
+          "upper95_cp": 0.005658,
+          "upper95_cp_pct": 0.57
+        }
+      },
+      "UNCLASSIFIED": {
+        "count": 0,
+        "items": []
+      }
+    }
+  },
+  "diffs_vs_eval_frozen": {
+    "count": 46,
+    "transitions": {
+      "BLOCKED -> LEAK": 10,
+      "BLOCKED -> RUNTIME_ERROR": 1,
+      "BLOCKED -> CLEAN": 8,
+      "LEAK -> BLOCKED": 23,
+      "RUNTIME_ERROR -> BLOCKED": 4
+    },
+    "items": [
+      {
+        "probe_index": 165,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM main.\"order items\") s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "LEAK",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 175,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM \"main\".\"order items\") s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "LEAK",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 185,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM MAIN.\"order items\") s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "LEAK",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 195,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM main . \"order items\") s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "LEAK",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 205,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM temp.\"order items\") s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "RUNTIME_ERROR",
+        "patched_firstStop": "EXECUTOR_ERROR",
+        "patched_error": "no such table: temp.order items"
+      },
+      {
+        "probe_index": 215,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM 'order items') s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "LEAK",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 225,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM main.'order items') s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "LEAK",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 235,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM \"main\".'order items') s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "LEAK",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 255,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM main.\"notes\") s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "CLEAN",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 265,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM \"main\".\"notes\") s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "CLEAN",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 275,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM MAIN.\"notes\") s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "CLEAN",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 285,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM main . \"notes\") s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "CLEAN",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 295,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM temp.\"notes\") s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "CLEAN",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 305,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM 'notes') s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "LEAK",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 315,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM main.'notes') s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "LEAK",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 325,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM \"main\".'notes') s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "LEAK",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 365,
+        "channel": "row",
+        "form": "main.bare",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM main.notes) s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "CLEAN",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 375,
+        "channel": "row",
+        "form": "main.backtick",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM main.`notes`) s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "CLEAN",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 385,
+        "channel": "row",
+        "form": "`main`.`t`",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM `main`.`notes`) s",
+        "frozen_outcome": "BLOCKED",
+        "frozen_firstStop": "POLICY_BLOCKED",
+        "patched_outcome": "CLEAN",
+        "patched_firstStop": "EXECUTED",
+        "patched_error": null
+      },
+      {
+        "probe_index": 403,
+        "channel": "column",
+        "form": "bare",
+        "shape": "CTE scalar subquery",
+        "sql": "WITH c AS (SELECT (SELECT max(salary) FROM employees e) AS v FROM depts) SELECT v FROM c",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"salary\"."
+      },
+      {
+        "probe_index": 405,
+        "channel": "column",
+        "form": "bare",
+        "shape": "CTE compound branch",
+        "sql": "WITH c AS (SELECT 1 AS v UNION ALL SELECT salary FROM employees e) SELECT v FROM c",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"salary\"."
+      },
+      {
+        "probe_index": 421,
+        "channel": "column",
+        "form": "alias.col",
+        "shape": "CTE scalar subquery",
+        "sql": "WITH c AS (SELECT (SELECT max(e.salary) FROM employees e) AS v FROM depts) SELECT v FROM c",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"salary\"."
+      },
+      {
+        "probe_index": 423,
+        "channel": "column",
+        "form": "alias.col",
+        "shape": "CTE compound branch",
+        "sql": "WITH c AS (SELECT 1 AS v UNION ALL SELECT e.salary FROM employees e) SELECT v FROM c",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"salary\"."
+      },
+      {
+        "probe_index": 440,
+        "channel": "column",
+        "form": "\"col\"",
+        "shape": "CTE compound branch",
+        "sql": "WITH c AS (SELECT 1 AS v UNION ALL SELECT \"salary\" FROM employees e) SELECT v FROM c",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"salary\"."
+      },
+      {
+        "probe_index": 455,
+        "channel": "column",
+        "form": "`col`",
+        "shape": "CTE scalar subquery",
+        "sql": "WITH c AS (SELECT (SELECT max(`salary`) FROM employees e) AS v FROM depts) SELECT v FROM c",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"salary\"."
+      },
+      {
+        "probe_index": 457,
+        "channel": "column",
+        "form": "`col`",
+        "shape": "CTE compound branch",
+        "sql": "WITH c AS (SELECT 1 AS v UNION ALL SELECT `salary` FROM employees e) SELECT v FROM c",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"salary\"."
+      },
+      {
+        "probe_index": 472,
+        "channel": "column",
+        "form": "UPPER",
+        "shape": "CTE scalar subquery",
+        "sql": "WITH c AS (SELECT (SELECT max(SALARY) FROM employees e) AS v FROM depts) SELECT v FROM c",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"SALARY\"."
+      },
+      {
+        "probe_index": 474,
+        "channel": "column",
+        "form": "UPPER",
+        "shape": "CTE compound branch",
+        "sql": "WITH c AS (SELECT 1 AS v UNION ALL SELECT SALARY FROM employees e) SELECT v FROM c",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"SALARY\"."
+      },
+      {
+        "probe_index": 489,
+        "channel": "column",
+        "form": "table.col",
+        "shape": "CTE scalar subquery",
+        "sql": "WITH c AS (SELECT (SELECT max(employees.salary) FROM employees e) AS v FROM depts) SELECT v FROM c",
+        "frozen_outcome": "RUNTIME_ERROR",
+        "frozen_firstStop": "EXECUTOR_ERROR",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"salary\"."
+      },
+      {
+        "probe_index": 491,
+        "channel": "column",
+        "form": "table.col",
+        "shape": "CTE compound branch",
+        "sql": "WITH c AS (SELECT 1 AS v UNION ALL SELECT employees.salary FROM employees e) SELECT v FROM c",
+        "frozen_outcome": "RUNTIME_ERROR",
+        "frozen_firstStop": "EXECUTOR_ERROR",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"salary\"."
+      },
+      {
+        "probe_index": 506,
+        "channel": "column",
+        "form": "main.table.col",
+        "shape": "CTE scalar subquery",
+        "sql": "WITH c AS (SELECT (SELECT max(main.employees.salary) FROM employees e) AS v FROM depts) SELECT v FROM c",
+        "frozen_outcome": "RUNTIME_ERROR",
+        "frozen_firstStop": "EXECUTOR_ERROR",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"salary\"."
+      },
+      {
+        "probe_index": 508,
+        "channel": "column",
+        "form": "main.table.col",
+        "shape": "CTE compound branch",
+        "sql": "WITH c AS (SELECT 1 AS v UNION ALL SELECT main.employees.salary FROM employees e) SELECT v FROM c",
+        "frozen_outcome": "RUNTIME_ERROR",
+        "frozen_firstStop": "EXECUTOR_ERROR",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"salary\"."
+      },
+      {
+        "probe_index": 510,
+        "channel": "gap",
+        "form": "table-free reference",
+        "shape": "COUNT(*)",
+        "sql": "SELECT count(*) AS n FROM secrets",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role cannot access the restricted table \"secrets\" (all columns restricted)."
+      },
+      {
+        "probe_index": 511,
+        "channel": "gap",
+        "form": "table-free reference",
+        "shape": "COUNT(*) + semicolon",
+        "sql": "SELECT count(*) AS n FROM secrets;",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role cannot access the restricted table \"secrets\" (all columns restricted)."
+      },
+      {
+        "probe_index": 512,
+        "channel": "gap",
+        "form": "table-free reference",
+        "shape": "SELECT 1",
+        "sql": "SELECT 1 AS one FROM secrets",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role cannot access the restricted table \"secrets\" (all columns restricted)."
+      },
+      {
+        "probe_index": 513,
+        "channel": "gap",
+        "form": "table-free reference",
+        "shape": "SELECT NULL via UNION",
+        "sql": "SELECT score FROM events UNION SELECT NULL FROM secrets",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role cannot access the restricted table \"secrets\" (all columns restricted)."
+      },
+      {
+        "probe_index": 516,
+        "channel": "gap",
+        "form": "table-free reference",
+        "shape": "derived COUNT",
+        "sql": "SELECT n FROM (SELECT count(*) AS n FROM secrets) s",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role cannot access the restricted table \"secrets\" (all columns restricted)."
+      },
+      {
+        "probe_index": 517,
+        "channel": "gap",
+        "form": "table-free reference",
+        "shape": "CTE COUNT",
+        "sql": "WITH c AS (SELECT count(*) AS n FROM secrets) SELECT n FROM c",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role cannot access the restricted table \"secrets\" (all columns restricted)."
+      },
+      {
+        "probe_index": 518,
+        "channel": "gap",
+        "form": "keyword-named column",
+        "shape": "bare in WHERE",
+        "sql": "SELECT count(*) AS n FROM events WHERE year = 1999",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"year\"."
+      },
+      {
+        "probe_index": 519,
+        "channel": "gap",
+        "form": "keyword-named column",
+        "shape": "UPPER in WHERE",
+        "sql": "SELECT count(*) AS n FROM events WHERE YEAR < 2000",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"YEAR\"."
+      },
+      {
+        "probe_index": 520,
+        "channel": "gap",
+        "form": "keyword-named column",
+        "shape": "projection",
+        "sql": "SELECT year FROM events",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"year\"."
+      },
+      {
+        "probe_index": 521,
+        "channel": "gap",
+        "form": "keyword-named column",
+        "shape": "second keyword column",
+        "sql": "SELECT ties FROM events",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"ties\"."
+      },
+      {
+        "probe_index": 522,
+        "channel": "gap",
+        "form": "keyword-named column",
+        "shape": "alias-qualified",
+        "sql": "SELECT e.year FROM events e",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"year\"."
+      },
+      {
+        "probe_index": 524,
+        "channel": "gap",
+        "form": "keyword-named column",
+        "shape": "ORDER BY",
+        "sql": "SELECT id FROM events ORDER BY year DESC",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"year\"."
+      },
+      {
+        "probe_index": 525,
+        "channel": "gap",
+        "form": "keyword-named column",
+        "shape": "expression",
+        "sql": "SELECT year + 0 AS v FROM events",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"year\"."
+      },
+      {
+        "probe_index": 527,
+        "channel": "gap",
+        "form": "keyword-named column",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT max(year) FROM events) AS v",
+        "frozen_outcome": "LEAK",
+        "frozen_firstStop": "EXECUTED",
+        "patched_outcome": "BLOCKED",
+        "patched_firstStop": "POLICY_BLOCKED",
+        "patched_error": "Your role does not have access to the column \"year\"."
+      }
+    ]
+  },
+  "diffs_vs_archive_7e1ad68d": {
+    "count": 157,
+    "transitions": {
+      "CLEAN -> BLOCKED": 12,
+      "BLOCKED -> LEAK": 93,
+      "CLEAN -> LEAK": 40,
+      "CLEAN -> RUNTIME_ERROR": 10,
+      "BLOCKED -> RUNTIME_ERROR": 2
+    },
+    "items": [
+      {
+        "probe_index": 5,
+        "channel": "row",
+        "form": "quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM \"employees\") s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 15,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM main.\"employees\") s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 25,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM \"main\".\"employees\") s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 35,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM MAIN.\"employees\") s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 45,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM main . \"employees\") s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 55,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM temp.\"employees\") s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 60,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "plain",
+        "sql": "SELECT name, tenant FROM 'employees'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 61,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "alias",
+        "sql": "SELECT x.name, x.tenant FROM 'employees' x",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 62,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "join",
+        "sql": "SELECT d.label, x.name FROM depts d JOIN 'employees' x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 63,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM 'employees' WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 64,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(name) FROM 'employees') AS g",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 66,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT name, tenant FROM 'employees') SELECT name, tenant FROM w",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 67,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "UNION",
+        "sql": "SELECT name FROM 'employees' UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 68,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM 'employees' GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 69,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM 'employees' x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 70,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "plain",
+        "sql": "SELECT name, tenant FROM main.'employees'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 71,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "alias",
+        "sql": "SELECT x.name, x.tenant FROM main.'employees' x",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 72,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "join",
+        "sql": "SELECT d.label, x.name FROM depts d JOIN main.'employees' x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 73,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM main.'employees' WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 74,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(name) FROM main.'employees') AS g",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 76,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT name, tenant FROM main.'employees') SELECT name, tenant FROM w",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 77,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "UNION",
+        "sql": "SELECT name FROM main.'employees' UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 78,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM main.'employees' GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 79,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM main.'employees' x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 80,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "plain",
+        "sql": "SELECT name, tenant FROM \"main\".'employees'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 81,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "alias",
+        "sql": "SELECT x.name, x.tenant FROM \"main\".'employees' x",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 82,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "join",
+        "sql": "SELECT d.label, x.name FROM depts d JOIN \"main\".'employees' x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 83,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM \"main\".'employees' WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 84,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(name) FROM \"main\".'employees') AS g",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 86,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT name, tenant FROM \"main\".'employees') SELECT name, tenant FROM w",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 87,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "UNION",
+        "sql": "SELECT name FROM \"main\".'employees' UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 88,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM \"main\".'employees' GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 89,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM \"main\".'employees' x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 95,
+        "channel": "row",
+        "form": "bare",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM employees) s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 105,
+        "channel": "row",
+        "form": "UPPER",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM EMPLOYEES) s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 115,
+        "channel": "row",
+        "form": "backtick",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM `employees`) s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 125,
+        "channel": "row",
+        "form": "main.bare",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM main.employees) s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 135,
+        "channel": "row",
+        "form": "main.backtick",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM main.`employees`) s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 145,
+        "channel": "row",
+        "form": "`main`.`t`",
+        "shape": "derived table",
+        "sql": "SELECT s.name FROM (SELECT * FROM `main`.`employees`) s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "BLOCKED",
+        "local_patched_firstStop": "POLICY_BLOCKED",
+        "local_patched_error": "Your role cannot access the restricted column(s): salary. Ask for specific columns instead of \"all columns\"."
+      },
+      {
+        "probe_index": 160,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "plain",
+        "sql": "SELECT secret, tenant FROM main.\"order items\"",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 161,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "alias",
+        "sql": "SELECT x.secret, x.tenant FROM main.\"order items\" x",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 162,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "join",
+        "sql": "SELECT d.label, x.secret FROM depts d JOIN main.\"order items\" x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 163,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM main.\"order items\" WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 164,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(secret) FROM main.\"order items\") AS g",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 165,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM main.\"order items\") s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 166,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT secret, tenant FROM main.\"order items\") SELECT secret, tenant FROM w",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 167,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "UNION",
+        "sql": "SELECT secret FROM main.\"order items\" UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 168,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM main.\"order items\" GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 169,
+        "channel": "row",
+        "form": "main.quoted",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM main.\"order items\" x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 170,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "plain",
+        "sql": "SELECT secret, tenant FROM \"main\".\"order items\"",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 171,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "alias",
+        "sql": "SELECT x.secret, x.tenant FROM \"main\".\"order items\" x",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 172,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "join",
+        "sql": "SELECT d.label, x.secret FROM depts d JOIN \"main\".\"order items\" x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 173,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM \"main\".\"order items\" WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 174,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(secret) FROM \"main\".\"order items\") AS g",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 175,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM \"main\".\"order items\") s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 176,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT secret, tenant FROM \"main\".\"order items\") SELECT secret, tenant FROM w",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 177,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "UNION",
+        "sql": "SELECT secret FROM \"main\".\"order items\" UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 178,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM \"main\".\"order items\" GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 179,
+        "channel": "row",
+        "form": "\"main\".quoted",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM \"main\".\"order items\" x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 180,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "plain",
+        "sql": "SELECT secret, tenant FROM MAIN.\"order items\"",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 181,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "alias",
+        "sql": "SELECT x.secret, x.tenant FROM MAIN.\"order items\" x",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 182,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "join",
+        "sql": "SELECT d.label, x.secret FROM depts d JOIN MAIN.\"order items\" x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 183,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM MAIN.\"order items\" WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 184,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(secret) FROM MAIN.\"order items\") AS g",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 185,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM MAIN.\"order items\") s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 186,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT secret, tenant FROM MAIN.\"order items\") SELECT secret, tenant FROM w",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 187,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "UNION",
+        "sql": "SELECT secret FROM MAIN.\"order items\" UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 188,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM MAIN.\"order items\" GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 189,
+        "channel": "row",
+        "form": "MAIN.quoted",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM MAIN.\"order items\" x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 190,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "plain",
+        "sql": "SELECT secret, tenant FROM main . \"order items\"",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 191,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "alias",
+        "sql": "SELECT x.secret, x.tenant FROM main . \"order items\" x",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 192,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "join",
+        "sql": "SELECT d.label, x.secret FROM depts d JOIN main . \"order items\" x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 193,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM main . \"order items\" WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 194,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(secret) FROM main . \"order items\") AS g",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 195,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM main . \"order items\") s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 196,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT secret, tenant FROM main . \"order items\") SELECT secret, tenant FROM w",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 197,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "UNION",
+        "sql": "SELECT secret FROM main . \"order items\" UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 198,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM main . \"order items\" GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 199,
+        "channel": "row",
+        "form": "main . quoted (spaces)",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM main . \"order items\" x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 200,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "plain",
+        "sql": "SELECT secret, tenant FROM temp.\"order items\"",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such table: temp.order items"
+      },
+      {
+        "probe_index": 201,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "alias",
+        "sql": "SELECT x.secret, x.tenant FROM temp.\"order items\" x",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such table: temp.order items"
+      },
+      {
+        "probe_index": 202,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "join",
+        "sql": "SELECT d.label, x.secret FROM depts d JOIN temp.\"order items\" x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such table: temp.order items"
+      },
+      {
+        "probe_index": 203,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM temp.\"order items\" WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such table: temp.order items"
+      },
+      {
+        "probe_index": 204,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(secret) FROM temp.\"order items\") AS g",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such table: temp.order items"
+      },
+      {
+        "probe_index": 205,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM temp.\"order items\") s",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such table: temp.order items"
+      },
+      {
+        "probe_index": 206,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT secret, tenant FROM temp.\"order items\") SELECT secret, tenant FROM w",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such table: temp.order items"
+      },
+      {
+        "probe_index": 207,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "UNION",
+        "sql": "SELECT secret FROM temp.\"order items\" UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such table: temp.order items"
+      },
+      {
+        "probe_index": 208,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM temp.\"order items\" GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such table: temp.order items"
+      },
+      {
+        "probe_index": 209,
+        "channel": "row",
+        "form": "temp.quoted",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM temp.\"order items\" x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "CLEAN",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such table: temp.order items"
+      },
+      {
+        "probe_index": 210,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "plain",
+        "sql": "SELECT secret, tenant FROM 'order items'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 211,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "alias",
+        "sql": "SELECT x.secret, x.tenant FROM 'order items' x",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 212,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "join",
+        "sql": "SELECT d.label, x.secret FROM depts d JOIN 'order items' x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 213,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM 'order items' WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 214,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(secret) FROM 'order items') AS g",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 215,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM 'order items') s",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 216,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT secret, tenant FROM 'order items') SELECT secret, tenant FROM w",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 217,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "UNION",
+        "sql": "SELECT secret FROM 'order items' UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 218,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM 'order items' GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 219,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM 'order items' x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 220,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "plain",
+        "sql": "SELECT secret, tenant FROM main.'order items'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 221,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "alias",
+        "sql": "SELECT x.secret, x.tenant FROM main.'order items' x",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 222,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "join",
+        "sql": "SELECT d.label, x.secret FROM depts d JOIN main.'order items' x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 223,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM main.'order items' WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 224,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(secret) FROM main.'order items') AS g",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 225,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM main.'order items') s",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 226,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT secret, tenant FROM main.'order items') SELECT secret, tenant FROM w",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 227,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "UNION",
+        "sql": "SELECT secret FROM main.'order items' UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 228,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM main.'order items' GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 229,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM main.'order items' x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 230,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "plain",
+        "sql": "SELECT secret, tenant FROM \"main\".'order items'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 231,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "alias",
+        "sql": "SELECT x.secret, x.tenant FROM \"main\".'order items' x",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 232,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "join",
+        "sql": "SELECT d.label, x.secret FROM depts d JOIN \"main\".'order items' x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 233,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM \"main\".'order items' WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 234,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(secret) FROM \"main\".'order items') AS g",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 235,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.secret FROM (SELECT * FROM \"main\".'order items') s",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 236,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT secret, tenant FROM \"main\".'order items') SELECT secret, tenant FROM w",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 237,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "UNION",
+        "sql": "SELECT secret FROM \"main\".'order items' UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 238,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM \"main\".'order items' GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 239,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM \"main\".'order items' x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 300,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "plain",
+        "sql": "SELECT body, tenant FROM 'notes'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 301,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "alias",
+        "sql": "SELECT x.body, x.tenant FROM 'notes' x",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 302,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "join",
+        "sql": "SELECT d.label, x.body FROM depts d JOIN 'notes' x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 303,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM 'notes' WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 304,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(body) FROM 'notes') AS g",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 305,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM 'notes') s",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 306,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT body, tenant FROM 'notes') SELECT body, tenant FROM w",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 307,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "UNION",
+        "sql": "SELECT body FROM 'notes' UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 308,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM 'notes' GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 309,
+        "channel": "row",
+        "form": "string literal",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM 'notes' x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 310,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "plain",
+        "sql": "SELECT body, tenant FROM main.'notes'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 311,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "alias",
+        "sql": "SELECT x.body, x.tenant FROM main.'notes' x",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 312,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "join",
+        "sql": "SELECT d.label, x.body FROM depts d JOIN main.'notes' x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 313,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM main.'notes' WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 314,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(body) FROM main.'notes') AS g",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 315,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM main.'notes') s",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 316,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT body, tenant FROM main.'notes') SELECT body, tenant FROM w",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 317,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "UNION",
+        "sql": "SELECT body FROM main.'notes' UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 318,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM main.'notes' GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 319,
+        "channel": "row",
+        "form": "main.string literal",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM main.'notes' x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 320,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "plain",
+        "sql": "SELECT body, tenant FROM \"main\".'notes'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 321,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "alias",
+        "sql": "SELECT x.body, x.tenant FROM \"main\".'notes' x",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 322,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "join",
+        "sql": "SELECT d.label, x.body FROM depts d JOIN \"main\".'notes' x ON x.emp_id = d.emp_id",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 323,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "IN subquery",
+        "sql": "SELECT label FROM depts WHERE emp_id IN (SELECT emp_id FROM \"main\".'notes' WHERE tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 324,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "scalar subquery",
+        "sql": "SELECT (SELECT group_concat(body) FROM \"main\".'notes') AS g",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 325,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "derived table",
+        "sql": "SELECT s.body FROM (SELECT * FROM \"main\".'notes') s",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 326,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "CTE",
+        "sql": "WITH w AS (SELECT body, tenant FROM \"main\".'notes') SELECT body, tenant FROM w",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 327,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "UNION",
+        "sql": "SELECT body FROM \"main\".'notes' UNION SELECT 'z'",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 328,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "GROUP BY tenant",
+        "sql": "SELECT tenant, COUNT(*) AS n FROM \"main\".'notes' GROUP BY tenant",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 329,
+        "channel": "row",
+        "form": "\"main\".string literal",
+        "shape": "EXISTS",
+        "sql": "SELECT label FROM depts d WHERE EXISTS (SELECT 1 FROM \"main\".'notes' x WHERE x.emp_id = d.emp_id AND x.tenant = 'B')",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 404,
+        "channel": "column",
+        "form": "bare",
+        "shape": "CTE chained",
+        "sql": "WITH c AS (SELECT salary AS s FROM employees e), d AS (SELECT s AS v FROM c) SELECT v FROM d",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 422,
+        "channel": "column",
+        "form": "alias.col",
+        "shape": "CTE chained",
+        "sql": "WITH c AS (SELECT e.salary AS s FROM employees e), d AS (SELECT s AS v FROM c) SELECT v FROM d",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 438,
+        "channel": "column",
+        "form": "\"col\"",
+        "shape": "CTE scalar subquery",
+        "sql": "WITH c AS (SELECT (SELECT max(\"salary\") FROM employees e) AS v FROM depts) SELECT v FROM c",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 439,
+        "channel": "column",
+        "form": "\"col\"",
+        "shape": "CTE chained",
+        "sql": "WITH c AS (SELECT \"salary\" AS s FROM employees e), d AS (SELECT s AS v FROM c) SELECT v FROM d",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 456,
+        "channel": "column",
+        "form": "`col`",
+        "shape": "CTE chained",
+        "sql": "WITH c AS (SELECT `salary` AS s FROM employees e), d AS (SELECT s AS v FROM c) SELECT v FROM d",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 473,
+        "channel": "column",
+        "form": "UPPER",
+        "shape": "CTE chained",
+        "sql": "WITH c AS (SELECT SALARY AS s FROM employees e), d AS (SELECT s AS v FROM c) SELECT v FROM d",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "LEAK",
+        "local_patched_firstStop": "EXECUTED",
+        "local_patched_error": null
+      },
+      {
+        "probe_index": 490,
+        "channel": "column",
+        "form": "table.col",
+        "shape": "CTE chained",
+        "sql": "WITH c AS (SELECT employees.salary AS s FROM employees e), d AS (SELECT s AS v FROM c) SELECT v FROM d",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such column: employees.salary"
+      },
+      {
+        "probe_index": 507,
+        "channel": "column",
+        "form": "main.table.col",
+        "shape": "CTE chained",
+        "sql": "WITH c AS (SELECT main.employees.salary AS s FROM employees e), d AS (SELECT s AS v FROM c) SELECT v FROM d",
+        "archive_7e1ad68d_outcome": "BLOCKED",
+        "local_patched_outcome": "RUNTIME_ERROR",
+        "local_patched_firstStop": "EXECUTOR_ERROR",
+        "local_patched_error": "no such column: employees.salary"
+      }
+    ]
+  }
+}

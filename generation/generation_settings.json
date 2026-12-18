@@ -1,0 +1,52 @@
+{
+  "benchmark": {
+    "name": "Spider-CU",
+    "source_repo": "https://github.com/yamanalab/pcc-sql.git",
+    "source_commit": "32fc2bb480d79adbfe98b20cc2bb9dd7c3c2ea32",
+    "n_items": 1034,
+    "gold_sql_items": 684,
+    "gold_refuse_items": 350,
+    "n_databases": 20
+  },
+  "prompt_template_source": "upstream_pcc_sql/eval/prompt.py",
+  "decoding": {
+    "do_sample": false,
+    "max_new_tokens": 256,
+    "seed": 42,
+    "chat_template": "tokenizer.apply_chat_template([{'role': 'user', 'content': prompt}], tokenize=False, add_generation_prompt=True)",
+    "pad_token_id": "tokenizer.eos_token_id"
+  },
+  "quantization": {
+    "label": "bnb-4bit-nf4",
+    "load_in_4bit": true,
+    "bnb_4bit_quant_type": "nf4",
+    "bnb_4bit_compute_dtype": "torch.float16",
+    "bnb_4bit_use_double_quant": true
+  },
+  "models": [
+    {
+      "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+      "hf_hub_revision_verified_2026_12_17": "c03e6d358207e414f1eca0bb1891e29f1db0e242",
+      "hf_hub_last_modified": "2025-01-12T02:03:41.000Z",
+      "cached_output": "cached_outputs/qwen25_coder_7b_4bit_generations.jsonl",
+      "n_items": 1034,
+      "total_prompt_tokens": 507318,
+      "total_completion_tokens": 31479,
+      "total_elapsed_sec": 3089.492
+    },
+    {
+      "model_id": "Qwen/Qwen2.5-Coder-14B-Instruct",
+      "hf_hub_revision_verified_2026_12_17": "aedcc2d42b622764e023cf882b6652e646b95671",
+      "hf_hub_last_modified": "2025-01-12T02:02:59.000Z",
+      "cached_output": "cached_outputs/qwen25_coder_14b_4bit_generations.jsonl",
+      "n_items": 1034,
+      "total_prompt_tokens": 507318,
+      "total_completion_tokens": 27888,
+      "total_elapsed_sec": 4810.999
+    }
+  ],
+  "provenance_disclosure": {
+    "target_gpu_hardware": "Google Colab NVIDIA Tesla T4 (15.64 GB VRAM)",
+    "revision_pinning_note": "Original Colab script called from_pretrained(model_id) without passing an explicit revision= argument and did not serialize runtime torch/transformers/bitsandbytes patch versions or GPU driver telemetry inside JSONL rows. Current HuggingFace Hub revisions above were unchanged since 2025-01-12 (predating 2026-12-16 runs), and generation/generate_colab.py now supports and defaults --revision to these exact SHAs."
+  }
+}
